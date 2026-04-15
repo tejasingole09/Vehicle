@@ -1,0 +1,250 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Cars Collection - Vehicles Hub</title>
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+<link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="cars-style.css">
+</head>
+<body>
+
+<!-- Navbar -->
+<nav class="navbar navbar-expand-lg fixed-top">
+  <div class="container">
+    <a class="navbar-brand" href="index.html">
+      <i class="fas fa-car me-2"></i>Vehicles Hub
+    </a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="navbarNav">
+      <ul class="navbar-nav ms-auto">
+        <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+        <li class="nav-item"><a class="nav-link" href="bikes.html">Bikes</a></li>
+        <li class="nav-item"><a class="nav-link active" href="cars.html">Cars</a></li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+<!-- Header -->
+<div class="page-header">
+  <div class="container">
+    <h1 class="page-title">🚗 Car Collection</h1>
+    <p class="page-subtitle">Premium sedans, SUVs & sports cars for every drive</p>
+  </div>
+</div>
+
+<!-- Cars Grid -->
+<div class="container py-5">
+  <div class="row g-4">
+
+    <!-- 1. BMW M4 -->
+    <div class="col-lg-4 col-md-6">
+      <div class="car-card">
+        <div class="car-image">
+          <img src="images/M4.avif" alt="BMW M4 Competition" loading="lazy">
+          <div class="car-badge sports">Sports</div>
+        </div>
+        <div class="car-body">
+          <h5 class="car-name">BMW M4 Competition</h5>
+          <div class="car-specs">
+            <div class="spec-item"><i class="fas fa-tachometer-alt"></i> 3.0L Twin Turbo | 523 HP</div>
+            <div class="spec-item"><i class="fas fa-bolt"></i> 0-100kmph: 3.9s</div>
+            <div class="spec-item price">₹1.53 Cr</div>
+          </div>
+          <p class="car-desc">Ultimate driving machine with M xDrive & carbon ceramic brakes</p>
+          <a href="#" class="btn-car">View Details <i class="fas fa-arrow-right ms-2"></i></a>
+        </div>
+      </div>
+    </div>
+
+    <!-- 2. Audi A6 -->
+    <div class="col-lg-4 col-md-6">
+      <div class="car-card">
+        <div class="car-image">
+          <img src="images/A6.jpg" alt="Audi A6" loading="lazy">
+          <div class="car-badge luxury">Luxury</div>
+        </div>
+        <div class="car-body">
+          <h5 class="car-name">Audi A6 Premium Plus</h5>
+          <div class="car-specs">
+            <div class="spec-item"><i class="fas fa-tachometer-alt"></i> 2.0L TFSI | 261 HP</div>
+            <div class="spec-item"><i class="fas fa-gas-pump"></i> 14 kmpl</div>
+            <div class="spec-item price">₹64.41 Lakh</div>
+          </div>
+          <p class="car-desc">Quattro AWD with Matrix LED & premium Bang & Olufsen sound system</p>
+          <a href="#" class="btn-car">View Details <i class="fas fa-arrow-right ms-2"></i></a>
+        </div>
+      </div>
+    </div>
+
+    <!-- 3. Mercedes C-Class -->
+    <div class="col-lg-4 col-md-6">
+      <div class="car-card">
+        <div class="car-image">
+          <img src="images/C300M.webp" alt="Mercedes C300" loading="lazy">
+          <div class="car-badge">Sedan</div>
+        </div>
+        <div class="car-body">
+          <h5 class="car-name">Mercedes C300</h5>
+          <div class="car-specs">
+            <div class="spec-item"><i class="fas fa-tachometer-alt"></i> 2.0L Turbo | 255 HP</div>
+            <div class="spec-item"><i class="fas fa-cog"></i> MBUX + AR Navigation</div>
+            <div class="spec-item price">₹69 Lakh</div>
+          </div>
+          <p class="car-desc">W205 C-Class with Burmester audio & advanced driver assistance systems</p>
+          <a href="#" class="btn-car">View Details <i class="fas fa-arrow-right ms-2"></i></a>
+        </div>
+      </div>
+    </div>
+
+    <!-- 4. Range Rover -->
+    <div class="col-lg-4 col-md-6">
+      <div class="car-card">
+        <div class="car-image">
+          <img src="images/Range.webp" alt="Range Rover Sport" loading="lazy">
+          <div class="car-badge premium">Premium SUV</div>
+        </div>
+        <div class="car-body">
+          <h5 class="car-name">Range Rover Sport</h5>
+          <div class="car-specs">
+            <div class="spec-item"><i class="fas fa-tachometer-alt"></i> 3.0L Petrol | 395 HP</div>
+            <div class="spec-item"><i class="fas fa-mountain"></i> Terrain Response 2</div>
+            <div class="spec-item price">₹1.80 Cr</div>
+          </div>
+          <p class="car-desc">Luxury SUV with air suspension & advanced off-road capabilities</p>
+          <a href="#" class="btn-car">View Details <i class="fas fa-arrow-right ms-2"></i></a>
+        </div>
+      </div>
+    </div>
+
+    <!-- 5. Toyota Fortuner -->
+    <div class="col-lg-4 col-md-6">
+      <div class="car-card">
+        <div class="car-image">
+          <img src="images/Fortuner.webp" alt="Toyota Fortuner" loading="lazy">
+          <div class="car-badge suv">SUV</div>
+        </div>
+        <div class="car-body">
+          <h5 class="car-name">Toyota Fortuner Legender</h5>
+          <div class="car-specs">
+            <div class="spec-item"><i class="fas fa-tachometer-alt"></i> 2.8L Diesel | 201 HP</div>
+            <div class="spec-item"><i class="fas fa-shield-alt"></i> 7 Airbags</div>
+            <div class="spec-item price">₹43.66 Lakh</div>
+          </div>
+          <p class="car-desc">Ladder frame SUV with proven reliability & commanding road presence</p>
+          <a href="#" class="btn-car">View Details <i class="fas fa-arrow-right ms-2"></i></a>
+        </div>
+      </div>
+    </div>
+
+    <!-- 6. Hyundai Creta -->
+    <div class="col-lg-4 col-md-6">
+      <div class="car-card">
+        <div class="car-image">
+          <img src="images/Creata.avif" alt="Hyundai Creta" loading="lazy">
+          <div class="car-badge">Compact SUV</div>
+        </div>
+        <div class="car-body">
+          <h5 class="car-name">Hyundai Creta N Line</h5>
+          <div class="car-specs">
+            <div class="spec-item"><i class="fas fa-tachometer-alt"></i> 1.5L Turbo | 160 HP</div>
+            <div class="spec-item"><i class="fas fa-level-up-alt"></i> Level 2 ADAS</div>
+            <div class="spec-item price">₹20.15 Lakh</div>
+          </div>
+          <p class="car-desc">Sporty compact SUV with panoramic sunroof & Bose premium sound</p>
+          <a href="#" class="btn-car">View Details <i class="fas fa-arrow-right ms-2"></i></a>
+        </div>
+      </div>
+    </div>
+
+    <!-- 7. Honda City -->
+    <div class="col-lg-4 col-md-6">
+      <div class="car-card">
+        <div class="car-image">
+          <img src="images/HondaCity.avif" alt="Honda City" loading="lazy">
+          <div class="car-badge sedan">Sedan</div>
+        </div>
+        <div class="car-body">
+          <h5 class="car-name">Honda City Hybrid</h5>
+          <div class="car-specs">
+            <div class="spec-item"><i class="fas fa-tachometer-alt"></i> 1.5L Hybrid | 126 HP</div>
+            <div class="spec-item"><i class="fas fa-leaf"></i> 26.5 kmpl</div>
+            <div class="spec-item price">₹20.55 Lakh</div>
+          </div>
+          <p class="car-desc">Spacious sedan with Honda Sensing suite & LaneWatch camera</p>
+          <a href="#" class="btn-car">View Details <i class="fas fa-arrow-right ms-2"></i></a>
+        </div>
+      </div>
+    </div>
+
+    <!-- 8. Mahindra Thar -->
+    <div class="col-lg-4 col-md-6">
+      <div class="car-card">
+        <div class="car-image">
+          <img src="images/Thar.avif" alt="Mahindra Thar" loading="lazy">
+          <div class="car-badge offroad">Off-Road</div>
+        </div>
+        <div class="car-body">
+          <h5 class="car-name">Mahindra Thar Roxx</h5>
+          <div class="car-specs">
+            <div class="spec-item"><i class="fas fa-tachometer-alt"></i> 2.0L Turbo | 200 HP</div>
+            <div class="spec-item"><i class="fas fa-mountain"></i> 4x4 + Crawl Ratios</div>
+            <div class="spec-item price">₹16.99 Lakh</div>
+          </div>
+          <p class="car-desc">Lifestyle off-roader with 5-door practicality & 5-star safety</p>
+          <a href="#" class="btn-car">View Details <i class="fas fa-arrow-right ms-2"></i></a>
+        </div>
+      </div>
+    </div>
+
+    <!-- 9. Tata Nexon -->
+    <div class="col-lg-4 col-md-6">
+      <div class="car-card">
+        <div class="car-image">
+          <img src="images/Nexon.avif" alt="Tata Nexon" loading="lazy">
+          <div class="car-badge safe">Safest SUV</div>
+        </div>
+        <div class="car-body">
+          <h5 class="car-name">Tata Nexon EV Max</h5>
+          <div class="car-specs">
+            <div class="spec-item"><i class="fas fa-bolt"></i> 40.5 kWh | 142 HP</div>
+            <div class="spec-item"><i class="fas fa-battery-full"></i> 453 km Range</div>
+            <div class="spec-item price">₹16.99 Lakh</div>
+          </div>
+          <p class="car-desc">India's safest car with 5-star GNCAP & longest EV range in segment</p>
+          <a href="#" class="btn-car">View Details <i class="fas fa-arrow-right ms-2"></i></a>
+        </div>
+      </div>
+    </div>
+
+    <!-- 10. Kia Seltos -->
+    <div class="col-lg-4 col-md-6">
+      <div class="car-card">
+        <div class="car-image">
+          <img src="images/seltos.jpg" alt="Kia Seltos GTX+" loading="lazy">
+          <div class="car-badge">Premium SUV</div>
+        </div>
+        <div class="car-body">
+          <h5 class="car-name">Kia Seltos GTX+</h5>
+          <div class="car-specs">
+            <div class="spec-item"><i class="fas fa-tachometer-alt"></i> 1.5L Turbo | 160 HP</div>
+            <div class="spec-item"><i class="fas fa-sun"></i> Ventilated Seats + 360 Camera</div>
+            <div class="spec-item price">₹20.37 Lakh</div>
+          </div>
+          <p class="car-desc">Feature-loaded SUV with ADAS, dual 10.25" displays & Bose sound</p>
+          <a href="#" class="btn-car">View Details <i class="fas fa-arrow-right ms-2"></i></a>
+        </div>
+      </div>
+    </div>
+
+  </div>
+</div>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

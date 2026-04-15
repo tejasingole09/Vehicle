@@ -1,0 +1,250 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Bikes Collection - Vehicles Hub</title>
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+<link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="bikes-style.css">
+</head>
+<body>
+
+<!-- Navbar -->
+<nav class="navbar navbar-expand-lg fixed-top">
+  <div class="container">
+    <a class="navbar-brand" href="index.html">
+      <i class="fas fa-motorcycle me-2"></i>Vehicles Hub
+    </a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="navbarNav">
+      <ul class="navbar-nav ms-auto">
+        <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+        <li class="nav-item"><a class="nav-link active" href="bikes.html">Bikes</a></li>
+        <li class="nav-item"><a class="nav-link" href="cars.html">Cars</a></li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+<!-- Header -->
+<div class="page-header">
+  <div class="container">
+    <h1 class="page-title">🏍️ Bike Collection</h1>
+    <p class="page-subtitle">Discover premium motorcycles for every riding style</p>
+  </div>
+</div>
+
+<!-- Bikes Grid -->
+<div class="container py-5">
+  <div class="row g-4">
+
+    <!-- 1. Yamaha R15 -->
+    <div class="col-lg-4 col-md-6">
+      <div class="bike-card">
+        <div class="bike-image">
+          <img src="images/R15.avif" alt="Yamaha R15 V4" loading="lazy">
+          <div class="bike-badge">Sports</div>
+        </div>
+        <div class="bike-body">
+          <h5 class="bike-name">Yamaha R15 V4</h5>
+          <div class="bike-specs">
+            <div class="spec-item"><i class="fas fa-tachometer-alt"></i> 155cc | 18.4 PS</div>
+            <div class="spec-item"><i class="fas fa-bolt"></i> 0-100kmph: 10.5s</div>
+            <div class="spec-item price">₹1.83 Lakh</div>
+          </div>
+          <p class="bike-desc">Aggressive styling with quickshifter & traction control. Perfect track weapon!</p>
+          <a href="#" class="btn-bike">View Details <i class="fas fa-arrow-right ms-2"></i></a>
+        </div>
+      </div>
+    </div>
+
+    <!-- 2. Royal Enfield Classic 350 -->
+    <div class="col-lg-4 col-md-6">
+      <div class="bike-card">
+        <div class="bike-image">
+          <img src="images/C350.avif" alt="Royal Enfield Classic 350" loading="lazy">
+          <div class="bike-badge retro">Retro</div>
+        </div>
+        <div class="bike-body">
+          <h5 class="bike-name">Royal Enfield Classic 350</h5>
+          <div class="bike-specs">
+            <div class="spec-item"><i class="fas fa-tachometer-alt"></i> 349cc | 20.2 PS</div>
+            <div class="spec-item"><i class="fas fa-weight-hanging"></i> 195kg</div>
+            <div class="spec-item price">₹1.93 Lakh</div>
+          </div>
+          <p class="bike-desc">Timeless cruiser with refined J-series engine. Iconic thump sound!</p>
+          <a href="#" class="btn-bike">View Details <i class="fas fa-arrow-right ms-2"></i></a>
+        </div>
+      </div>
+    </div>
+
+    <!-- 3. KTM Duke 200 -->
+    <div class="col-lg-4 col-md-6">
+      <div class="bike-card">
+        <div class="bike-image">
+          <img src="images/KTM200.avif" alt="KTM Duke 200" loading="lazy">
+          <div class="bike-badge orange">Street</div>
+        </div>
+        <div class="bike-body">
+          <h5 class="bike-name">KTM 200 Duke</h5>
+          <div class="bike-specs">
+            <div class="spec-item"><i class="fas fa-tachometer-alt"></i> 199.5cc | 25 PS</div>
+            <div class="spec-item"><i class="fas fa-gas-pump"></i> 33 kmpl</div>
+            <div class="spec-item price">₹1.85 Lakh</div>
+          </div>
+          <p class="bike-desc">Ready To Race naked streetfighter with sharp handling & TFT display</p>
+          <a href="#" class="btn-bike">View Details <i class="fas fa-arrow-right ms-2"></i></a>
+        </div>
+      </div>
+    </div>
+
+    <!-- 4. Pulsar NS200 -->
+    <div class="col-lg-4 col-md-6">
+      <div class="bike-card">
+        <div class="bike-image">
+          <img src="images/ns200.webp" alt="Bajaj Pulsar NS200" loading="lazy">
+          <div class="bike-badge">Naked</div>
+        </div>
+        <div class="bike-body">
+          <h5 class="bike-name">Pulsar NS200</h5>
+          <div class="bike-specs">
+            <div class="spec-item"><i class="fas fa-tachometer-alt"></i> 199cc | 24.5 PS</div>
+            <div class="spec-item"><i class="fas fa-bolt"></i> Dual Channel ABS</div>
+            <div class="spec-item price">₹1.57 Lakh</div>
+          </div>
+          <p class="bike-desc">Triple spark DTS-i engine with beastly torque. Value for money king!</p>
+          <a href="#" class="btn-bike">View Details <i class="fas fa-arrow-right ms-2"></i></a>
+        </div>
+      </div>
+    </div>
+
+    <!-- 5. TVS Apache RTR 160 -->
+    <div class="col-lg-4 col-md-6">
+      <div class="bike-card">
+        <div class="bike-image">
+          <img src="images/TVSApache.avif" alt="TVS Apache RTR 160" loading="lazy">
+          <div class="bike-badge">Sports</div>
+        </div>
+        <div class="bike-body">
+          <h5 class="bike-name">Apache RTR 160 4V</h5>
+          <div class="bike-specs">
+            <div class="spec-item"><i class="fas fa-tachometer-alt"></i> 159cc | 17.6 PS</div>
+            <div class="spec-item"><i class="fas fa-bluetooth"></i> Bluetooth + 3 Modes</div>
+            <div class="spec-item price">₹1.34 Lakh</div>
+          </div>
+          <p class="bike-desc">Race derived tech with GTT, adjustable suspension & smart features</p>
+          <a href="#" class="btn-bike">View Details <i class="fas fa-arrow-right ms-2"></i></a>
+        </div>
+      </div>
+    </div>
+
+    <!-- 6. Honda Hornet 2.0 -->
+    <div class="col-lg-4 col-md-6">
+      <div class="bike-card">
+        <div class="bike-image">
+          <img src="images/Hornet.avif" alt="Honda Hornet 2.0" loading="lazy">
+          <div class="bike-badge">Street</div>
+        </div>
+        <div class="bike-body">
+          <h5 class="bike-name">Honda Hornet 2.0</h5>
+          <div class="bike-specs">
+            <div class="spec-item"><i class="fas fa-tachometer-alt"></i> 184cc | 17 PS</div>
+            <div class="spec-item"><i class="fas fa-shield-alt"></i> Honda Selectable Torque</div>
+            <div class="spec-item price">₹1.57 Lakh</div>
+          </div>
+          <p class="bike-desc">Refined HET engine with aggressive streetfighter styling & LED lights</p>
+          <a href="#" class="btn-bike">View Details <i class="fas fa-arrow-right ms-2"></i></a>
+        </div>
+      </div>
+    </div>
+
+    <!-- 7. Hero Xpulse 200 -->
+    <div class="col-lg-4 col-md-6">
+      <div class="bike-card">
+        <div class="bike-image">
+          <img src="images/Xpluse.jpg" alt="Hero Xpulse 200" loading="lazy">
+          <div class="bike-badge adventure">ADV</div>
+        </div>
+        <div class="bike-body">
+          <h5 class="bike-name">Hero Xpulse 200 4V</h5>
+          <div class="bike-specs">
+            <div class="spec-item"><i class="fas fa-tachometer-alt"></i> 199cc | 19 PS</div>
+            <div class="spec-item"><i class="fas fa-mountain"></i> 190mm Ground Clearance</div>
+            <div class="spec-item price">₹1.51 Lakh</div>
+          </div>
+          <p class="bike-desc">Ultimate adventure bike with off-road capability & rally kit option</p>
+          <a href="#" class="btn-bike">View Details <i class="fas fa-arrow-right ms-2"></i></a>
+        </div>
+      </div>
+    </div>
+
+    <!-- 8. Yamaha MT-15 -->
+    <div class="col-lg-4 col-md-6">
+      <div class="bike-card">
+        <div class="bike-image">
+          <img src="images/MT15.avif" alt="Yamaha MT-15 V2" loading="lazy">
+          <div class="bike-badge">Naked</div>
+        </div>
+        <div class="bike-body">
+          <h5 class="bike-name">Yamaha MT-15 V2</h5>
+          <div class="bike-specs">
+            <div class="spec-item"><i class="fas fa-tachometer-alt"></i> 155cc | 18.4 PS</div>
+            <div class="spec-item"><i class="fas fa-sliders-h"></i> Upside Down Forks</div>
+            <div class="spec-item price">₹1.69 Lakh</div>
+          </div>
+          <p class="bike-desc">Dark side of Japan with VVA, quickshifter & premium USD forks</p>
+          <a href="#" class="btn-bike">View Details <i class="fas fa-arrow-right ms-2"></i></a>
+        </div>
+      </div>
+    </div>
+
+    <!-- 9. BMW G310R -->
+    <div class="col-lg-4 col-md-6">
+      <div class="bike-card">
+        <div class="bike-image">
+          <img src="images/BMW G310R.avif" alt="BMW G310R" loading="lazy">
+          <div class="bike-badge premium">Premium</div>
+        </div>
+        <div class="bike-body">
+          <h5 class="bike-name">BMW G310R</h5>
+          <div class="bike-specs">
+            <div class="spec-item"><i class="fas fa-tachometer-alt"></i> 313cc | 34 PS</div>
+            <div class="spec-item"><i class="fas fa-crown"></i> Premium Build</div>
+            <div class="spec-item price">₹2.95 Lakh</div>
+          </div>
+          <p class="bike-desc">German engineering roadster with reverse inclined engine & premium features</p>
+          <a href="#" class="btn-bike">View Details <i class="fas fa-arrow-right ms-2"></i></a>
+        </div>
+      </div>
+    </div>
+
+    <!-- 10. Kawasaki Ninja 300 -->
+    <div class="col-lg-4 col-md-6">
+      <div class="bike-card">
+        <div class="bike-image">
+          <img src="images/Ninja.avif" alt="Kawasaki Ninja 300" loading="lazy">
+          <div class="bike-badge">Sports</div>
+        </div>
+        <div class="bike-body">
+          <h5 class="bike-name">Kawasaki Ninja 300</h5>
+          <div class="bike-specs">
+            <div class="spec-item"><i class="fas fa-tachometer-alt"></i> 296cc | 39 PS</div>
+            <div class="spec-item"><i class="fas fa-bolt"></i> 30+ kmpl Highway</div>
+            <div class="spec-item price">₹3.43 Lakh</div>
+          </div>
+          <p class="bike-desc">Iconic Sugomi styling with parallel-twin engine. Pure sports thrill!</p>
+          <a href="#" class="btn-bike">View Details <i class="fas fa-arrow-right ms-2"></i></a>
+        </div>
+      </div>
+    </div>
+
+  </div>
+</div>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
